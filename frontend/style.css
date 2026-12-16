@@ -1,0 +1,327 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  color: #edf4ff;
+  font:
+    14px Inter,
+    "Segoe UI",
+    sans-serif;
+  line-height: 1.5;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #283952;
+  background: #101c30;
+  border-radius: 8px;
+  padding: 9px 14px;
+}
+button,
+summary,
+select {
+  cursor: pointer;
+}
+button {
+  background: #2668ed;
+  font-weight: 600;
+  border: 0;
+}
+button:hover,
+a:hover {
+  filter: brightness(1.25);
+}
+button,
+.brand,
+b,
+small,
+h3,
+header,
+.title,
+.event {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.brand {
+  font-weight: 720;
+  font-size: 19px;
+  letter-spacing: -0.6px;
+  margin: 6px 0 38px;
+}
+.brand svg,
+svg.lucide,
+a {
+  color: #55bcff;
+}
+em {
+  font-style: normal;
+  color: #79baff;
+  font-size: 12px;
+  letter-spacing: 0.3px;
+}
+aside {
+  width: 220px;
+  background: #0d1525;
+  border-right: 1px solid #202e44;
+  position: fixed;
+  inset: 0 auto 0 0;
+  padding: 22px 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+aside button,
+header button,
+.secondary,
+.incident {
+  background: transparent;
+  color: #a8b7cd;
+  padding: 12px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+aside button svg.lucide {
+  color: inherit;
+}
+aside .active,
+aside button:hover,
+.incident:hover {
+  background: #152e54;
+  color: #7ecaff;
+}
+aside button:nth-of-type(5) {
+  margin-top: 26px;
+}
+footer {
+  margin-top: auto;
+  color: #91a4bf;
+  padding: 20px 8px;
+}
+main {
+  margin-left: 220px;
+}
+header {
+  height: 66px;
+  padding: 0 3%;
+  border-bottom: 1px solid #202e44;
+  color: #97a9c3;
+  font-size: 13px;
+}
+header em {
+  margin-left: auto;
+}
+header b,
+b {
+  color: #deebfa;
+}
+article {
+  padding: 28px 3.4%;
+  max-width: 1600px;
+  margin: auto;
+}
+.title,
+h3,
+small,
+.incident {
+  justify-content: space-between;
+}
+h1,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: 28px;
+  letter-spacing: -1px;
+}
+h3 {
+  font-size: 16px;
+  letter-spacing: -0.3px;
+  margin-bottom: 12px;
+}
+p,
+small,
+time {
+  color: #93a7c2;
+}
+p {
+  margin: 6px 0 16px;
+  overflow-wrap: anywhere;
+}
+section {
+  background: #101a2b;
+  border: 1px solid #21314a;
+  border-radius: 14px;
+  padding: 20px;
+  min-width: 0;
+  margin-bottom: 18px;
+}
+section button {
+  display: inline-flex;
+  margin: 6px;
+}
+.cards,
+.grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(4, 1fr);
+}
+.grid {
+  grid-template-columns: 1.8fr 1fr;
+}
+strong {
+  display: block;
+  font-size: 27px;
+  margin-top: 10px;
+  letter-spacing: -0.8px;
+}
+small {
+  font-size: 13px;
+  font-weight: 400;
+}
+.event {
+  margin-top: 12px;
+  font-size: 13px;
+}
+.event small,
+time {
+  font-size: 11px;
+}
+time {
+  margin-left: auto;
+}
+.row {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  border-top: 1px solid #21314a;
+  padding: 13px 0;
+  color: #acbed8;
+}
+.ok,
+.bad {
+  color: #47dfbb;
+  font-size: 12px;
+}
+.bad {
+  color: #ffa878;
+}
+header em {
+  background: #142f36;
+  padding: 5px 10px;
+  border-radius: 7px;
+}
+select {
+  padding: 6px 10px;
+  font-size: 13px;
+}
+text {
+  fill: #8fa3bf;
+  font-size: 11px;
+}
+.login {
+  max-width: 400px;
+  margin: 14vh auto;
+  padding: 34px;
+}
+.login form {
+  display: grid;
+  gap: 14px;
+}
+.login button {
+  justify-content: center;
+}
+textarea,
+progress,
+.incident {
+  width: 100%;
+}
+textarea {
+  min-height: 118px;
+}
+progress {
+  accent-color: #35b5ff;
+}
+details {
+  padding: 12px;
+  border-top: 1px solid #21314a;
+}
+a {
+  display: inline-block;
+  margin: 12px;
+}
+.mini aside {
+  width: 74px;
+}
+.mini aside span,
+.mini footer,
+.mini .brand em {
+  display: none;
+}
+.mini .brand {
+  font-size: 0;
+}
+.mini main {
+  margin-left: 74px;
+}
+@media (max-width: 1050px) {
+  .grid,
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 760px) {
+  aside,
+  .mini aside {
+    width: 100%;
+    height: 57px;
+    flex-direction: row;
+    z-index: 3;
+    padding: 6px;
+    justify-content: space-evenly;
+  }
+  aside button {
+    padding: 8px;
+  }
+  aside button:nth-of-type(5) {
+    margin: 0;
+  }
+  aside span,
+  aside .brand,
+  footer,
+  header button,
+  header b {
+    display: none;
+  }
+  main,
+  .mini main {
+    margin: 57px 0 0;
+  }
+  section {
+    padding: 12px;
+  }
+  .cards {
+    gap: 8px;
+  }
+  .row {
+    font-size: 11px;
+  }
+  .row svg {
+    display: none;
+  }
+  h1 {
+    font-size: 22px;
+  }
+  strong {
+    font-size: 21px;
+  }
+  small {
+    font-size: 11px;
+  }
+}
